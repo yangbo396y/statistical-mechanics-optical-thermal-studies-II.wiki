@@ -5,7 +5,7 @@ This wiki provides supplementary information for the research works collected in
 
 ## About This Series
 
-The preceding studies are collected in [*[Statistical Mechanics, Optical and Thermal Studies-II](https://github.com/yangbo396y/statistical-mechanics-optical-thermal-studies-II/wiki/_new)*] continues the previous collection of studies on statistical mechanics, optical and thermal phenomena, with particular attention to their underlying physical and statistical meanings.
+The preceding studies are collected in [*[Statistical Mechanics, Optical and Thermal Studies-II](https://github.com/yangbo396y/statistical-mechanics-optical-thermal-studies-II)*] continues the previous collection of studies on statistical mechanics, optical and thermal phenomena, with particular attention to their underlying physical and statistical meanings.
 
 ## Current Study
 
